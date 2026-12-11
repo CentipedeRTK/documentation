@@ -3,10 +3,10 @@
 ### 1. Download the image for Raspberry Pi / Orange Pi
 
 Download the RTKBase image for your board from your computer:
- - Orange Pi Zero: [BaseGNSS_2.7.0_Opi-Zero](https://github.com/Stefal/build/releases/download/2.7.0_25.11/Armbian-unofficial_25.11.1_RTKBase_2.7.0_Orangepizero_trixie_current_6.12.58_minimal.zip)
- - Orange Pi Zero 2: [BaseGNSS_2.7.0_Opi-Zero2](https://github.com/Stefal/build/releases/download/2.7.0_25.11/Armbian-unofficial_25.11.1_RTKBase_2.7.0_Orangepizero2_trixie_current_6.12.58_minimal.zip)
- - Orange Pi Zero 3: [BaseGNSS_2.7.0_Opi-Zero3](https://github.com/Stefal/build/releases/download/2.7.0_25.11/Armbian-unofficial_25.11.1_RTKBase_2.7.0_Orangepizero3_trixie_current_6.12.58_minimal.zip)
- - Raspberry Pi 64b: [BaseGNSS_2.7.0_Raspberry_Pi](https://github.com/Stefal/build/releases/download/2.7.0_25.11/Armbian-unofficial_25.11.1_RTKBase_2.7.0_Rpi4b_trixie_current_6.12.58_minimal.zip)
+ - Orange Pi Zero : [BaseGNSS_2.7.1_Opi-Zero](https://github.com/Stefal/build/releases/download/2.7.1_26.11/Armbian-unofficial_26.11.0_RTKBase_2.7.1_Orangepizero_trixie_current_6.18.64_minimal.zip)
+ - Orange Pi Zero 2 : [BaseGNSS_2.7.1_Opi-Zero2](https://github.com/Stefal/build/releases/download/2.7.1_26.11/Armbian-unofficial_26.11.0_RTKBase_2.7.1_Orangepizero2_trixie_current_6.18.64_minimal.zip)
+ - Orange Pi Zero 3 : [BaseGNSS_2.7.1_Opi-Zero3](https://github.com/Stefal/build/releases/download/2.7.1_26.11/Armbian-unofficial_26.11.0_RTKBase_2.7.1_Orangepizero3_trixie_current_6.18.64_minimal.zip)
+ - Raspberry Pi 64b: [BaseGNSS_2.7.1_Raspberry_Pi](https://github.com/Stefal/build/releases/download/2.7.1_26.11/Armbian-unofficial_26.11.0_RTKBase_2.7.1_Rpi4b_trixie_current_6.18.64_minimal.zip)
 
 **Warning:** do not copy the `Base_GNSS_X.X.X.zip` image directly onto the micro SD card!!!
 
